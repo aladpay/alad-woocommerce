@@ -5,6 +5,10 @@ updates:
     schedule: { interval: "daily", time: "08:30", timezone: "Africa/Addis_Ababa" }
     groups: { minor-and-patch: { update-types: ["minor", "patch"] } }
     commit-message: { prefix: "deps" }
+    ignore:
+      # PHPUnit majors follow the pinned dev PHP version (composer config.platform.php).
+      - dependency-name: "phpunit/phpunit"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule: { interval: "daily", time: "08:30", timezone: "Africa/Addis_Ababa" }
