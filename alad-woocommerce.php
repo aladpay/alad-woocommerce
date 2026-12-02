@@ -14,7 +14,7 @@
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
  * WC requires at least: 7.0
- * WC tested up to:      10.9
+ * WC tested up to:      11.3
  *
  * @package Alad_WooCommerce
  */
